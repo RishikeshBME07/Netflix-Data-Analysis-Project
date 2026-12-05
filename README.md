@@ -4,7 +4,7 @@ Exploratory Data Analysis (EDA) and insights report on the Netflix Movies & TV S
 Project 01 – PlutoAcademy AI & ML Internship.
 
 ## 📌 Objective
-Netflix content-oda trends, types, countries, ratings, and release patterns-ah analyze panni useful insights edukkurathu.
+To analyze Netflix content trends across types, countries, ratings, and release years, and to draw useful insights from the data.
 
 ## 🛠️ Tools Used
 - Python
