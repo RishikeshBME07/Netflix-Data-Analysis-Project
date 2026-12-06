@@ -1,30 +1,29 @@
-# 🎬 Netflix Data Analysis Project
+# Netflix Data Analysis Project
 
-Exploratory Data Analysis (EDA) and insights report on the Netflix Movies & TV Shows dataset.
-Project 01 – PlutoAcademy AI & ML Internship.
+Project 01: Exploratory Data Analysis & Insights Report
+PlutoAcademy AI & ML Internship Program
 
-## 📌 Objective
-To analyze Netflix content trends across types, countries, ratings, and release years, and to draw useful insights from the data.
+## Dataset
+Netflix Movies & TV Shows dataset (Kaggle)
+https://www.kaggle.com/datasets/shivamb/netflix-shows
 
-## 🛠️ Tools Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
+## What this project does
+1. Load and inspect the data
+2. Clean the data (missing values, data types, irrelevant columns)
+3. Exploratory data analysis (5 questions using Pandas)
+4. Visualizations (bar, line, histogram, scatter, pie, heatmap)
+5. Insights report with 5 data-backed insights
 
-## 🔍 What I Did
-- Data loading and cleaning (missing values, duplicates)
-- Movies vs TV Shows analysis
-- Content by country, rating, and release year
-- Data visualizations
-- Conclusion and key insights
+## Tools
+Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
-## 📂 Files
-- `Netflix_Data_Analysis_Project` – main notebook (code, charts, conclusion)
+## Files
+- `Netflix_Data_Analysis_Project.ipynb`: full notebook with outputs
 
-## 👤 Author
-Rishikesh  
-GitHub: [RishikeshBME07](https://github.com/RishikeshBME07)# Netflix-Data-Analysis-Project
-Netflix Data Analysis Project using Python
+## Colab Notebook
+(Paste your Colab link here)
+
+## Author
+Rishikesh
+GitHub: [RishikeshBME07](https://github.com/RishikeshBME07)
+
