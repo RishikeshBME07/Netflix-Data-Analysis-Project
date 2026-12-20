@@ -21,7 +21,8 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 - `Netflix_Data_Analysis_Project.ipynb`: full notebook with outputs
 
 ## Colab Notebook
-(Paste your Colab link here)
+
+[Open Google Colab Notebook](https://colab.research.google.com/github/RishikeshBME07/Netflix-Data-Analysis-Project/blob/main/Netflix_Data_Analysis_Project.ipynb)
 
 ## Author
 Rishikesh
